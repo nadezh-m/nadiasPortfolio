@@ -1,0 +1,66 @@
+/* ═══════════════════════════════════════
+   CONTACT PAGE — contact.css
+════════════════════════════════════════ */
+
+/* ─── CONTACT LAYOUT ─── */
+.contact-wrap {
+  min-height: 100vh;
+  background: var(--black);
+}
+
+/* ─── LEFT PANEL (now full width) ─── */
+.contact-left {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 148px 56px 100px;
+  display: flex; flex-direction: column; justify-content: space-between;
+  min-height: 100vh;
+}
+.contact-left h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 4.5vw, 4rem);
+  font-weight: 300; line-height: 1.1; color: var(--cream);
+  margin-bottom: 24px;
+  animation: fadeUp 0.8s var(--ease) 0.2s both;
+}
+.contact-left h1 em { font-style: italic; color: var(--gold); }
+.contact-intro {
+  font-size: 0.86rem; line-height: 1.85; color: var(--gray);
+  max-width: 360px; margin-bottom: 52px;
+  animation: fadeUp 0.8s var(--ease) 0.35s both;
+}
+
+/* ─── INFO LIST ─── */
+.info-list {
+  display: flex; flex-direction: column; gap: 28px;
+  animation: fadeUp 0.8s var(--ease) 0.5s both;
+}
+.info-item {}
+.info-lbl {
+  font-size: 0.58rem; letter-spacing: 0.3em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 6px;
+}
+.info-val {
+  font-family: var(--font-display);
+  font-size: 1.1rem; font-weight: 400; color: var(--cream);
+}
+.info-val a { color: var(--cream); text-decoration: none; transition: color 0.3s; }
+.info-val a:hover { color: var(--gold); }
+
+/* ─── SOCIAL ─── */
+.social-row {
+  display: flex; gap: 18px; margin-top: 60px;
+  animation: fadeUp 0.8s var(--ease) 0.65s both;
+}
+.social-row a {
+  font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--gray); text-decoration: none;
+  border-bottom: 1px solid rgba(201,169,110,0.2); padding-bottom: 2px;
+  transition: color 0.3s, border-color 0.3s;
+}
+.social-row a:hover { color: var(--gold); border-color: var(--gold); }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 920px) {
+  .contact-left { padding: 120px 24px 60px; }
+}
